@@ -3,26 +3,49 @@ import contactHeroImg from '../assets/images/contact-hero.webp'
 
 export const companyContact = {
   name: 'Luciole Energy',
-  phone: {
-    display: '+225 07 07 23 73 53',
-    href: 'tel:+2250707237353',
-    raw: '+2250707237353',
-    label: 'Assistance technique & astreinte industrielle',
-  },
+  phones: [
+    {
+      display: '+225 27 23 433 860',
+      href: 'tel:+2252723433860',
+      raw: '+2252723433860',
+    },
+    {
+      display: '+225 07 07 237 353',
+      href: 'tel:+2250707237353',
+      raw: '+2250707237353',
+    },
+    {
+      display: '+225 05 45 489 480',
+      href: 'tel:+2250545489480',
+      raw: '+2250545489480',
+    },
+    {
+      display: '+225 07 69 396 250',
+      href: 'tel:+2250769396250',
+      raw: '+2250769396250',
+    },
+  ],
   email: {
     display: 'info@luciole-energy.com',
     href: 'mailto:info@luciole-energy.com',
-    label: 'Réponse garantie sous 48 heures ouvrées',
   },
   address: {
     city: 'Abidjan, Côte d\'Ivoire',
-    street: 'Zone Industrielle de Yopougon, Batim 3 Rue S153',
-    full: 'Abidjan, Yopougon Batim 3, Rue S153',
+    street: 'Yopougon Batim 3, Rue S153',
+    full: 'Abidjan, Côte d\'Ivoire – Yopougon Batim 3, Rue S153',
   },
-  hours: {
-    label: 'Horaires de bureau',
-    schedule: 'Lundi - Vendredi : 08h00 - 18h00',
-  },
+  socials: [
+    {
+      id: 'facebook',
+      name: 'Facebook',
+      href: 'https://www.facebook.com/share/18ESBYpsrH/',
+    },
+    {
+      id: 'linkedin',
+      name: 'LinkedIn',
+      href: 'https://www.linkedin.com/company/luciole-%C3%A9nergie-ci/',
+    },
+  ],
   emergency: {
     label: 'Disponibilité intervention d\'urgence',
     badge: '24/7 Astreinte',
@@ -54,8 +77,6 @@ export const contactPageData = {
     cardTitle: 'Demande de devis & étude',
     cardSubtitle:
       'Remplissez les détails ci-dessous. Un ingénieur d\'affaires étudiera votre cahier des charges.',
-    confidentiality:
-      'Données protégées et traitées sous stricte confidentialité industrielle.',
     consent:
       'En envoyant ce formulaire, vous acceptez d\'être recontacté au sujet de votre demande.',
     buttonText: 'Demander une consultation',

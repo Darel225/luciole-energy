@@ -24,81 +24,98 @@ const SERVICES_DATA = [
   {
     num: '01',
     label: "PÔLE D'EXPERTISE 01",
-    title: 'Ingénierie Électrique HT/BT',
+    title: 'Électricité HT/BT',
     paragraph:
-      'Conception, dimensionnement, installation et déploiement de réseaux électriques haute et basse tension, adaptés aux exigences des infrastructures industrielles, minières et tertiaires. Nous assurons des solutions fiables et performantes, intégrant les équipements de distribution, les postes de transformation et les systèmes de protection pour garantir une alimentation électrique continue et sécurisée.',
+      "LUCIOLE ENERGY accompagne les entreprises dans l'étude, la conception, la réalisation et la maintenance de leurs installations électriques HT/BT. Nos solutions sont conçues pour garantir la sécurité, la fiabilité et la continuité de l'alimentation électrique des bâtiments, sites industriels et infrastructures techniques.",
+    listHeading: 'Nos domaines',
     points: [
-      { label: 'Postes de transformation', mention: 'HTA / BT' },
-      { label: 'Tableaux généraux (TGBT)', mention: 'Norme IEC 61439' },
-      { label: 'Réseaux de distribution', mention: 'Continu & sécurisé' },
+      { label: 'Lignes électriques HT' },
+      { label: 'Électricité industrielle & bâtiment' },
+      { label: 'Réalisation de tableauterie' },
+      { label: 'Tableaux et armoires électriques' },
+      { label: 'Maintenance des installations électriques' },
     ],
     image: SERVICES_IMAGES.pole1,
     alt: 'Techniciens Luciole Energy devant un poste de transformation haute tension',
-    legend: 'Infrastructure HT/BT · Sécurité opérationnelle',
+    legend: '',
     bgLight: false, // Fond blanc
   },
   {
     num: '02',
     label: "PÔLE D'EXPERTISE 02",
-    title: 'Énergies Renouvelables & Solaire',
+    title: 'Générateurs de secours & Data Center',
     paragraph:
-      'Accompagnement dans votre transition énergétique à travers la conception, l\'installation et l\'intégration de centrales solaires photovoltaïques et de systèmes de stockage adaptés à vos besoins. Nous développons des solutions énergétiques performantes, combinant production solaire, stockage et gestion intelligente de l\'énergie afin de réduire vos coûts, optimiser votre consommation et renforcer votre autonomie énergétique.',
+      'LUCIOLE ENERGY déploie des solutions de secours pour garantir la continuité des activités et sécuriser les équipements sensibles.',
+    listHeading: 'Nos solutions – Installation et maintenance de :',
     points: [
-      { label: 'Centrales solaires B2B', mention: 'Sol / Toiture' },
-      { label: 'Stockage d\'énergie', mention: 'BESS hybride' },
-      { label: 'Audit d\'efficacité énergétique', mention: 'ISO 50001' },
+      { label: 'Groupes électrogènes toutes marques et puissances' },
+      { label: 'Vente et location de groupes électrogènes' },
+      { label: 'Onduleurs' },
+      { label: 'Régulateurs de tension' },
+      { label: 'Infrastructures Data Center' },
     ],
-    image: SERVICES_IMAGES.pole2,
-    alt: 'Centrale solaire photovoltaïque au coucher du soleil',
-    legend: 'Transition énergétique · Autonomie industrielle',
+    image: SERVICES_IMAGES.pole4,
+    alt: 'Équipements de secours électrique et groupes électrogènes sur site',
+    legend: '',
     bgLight: true, // Fond #F6F8F7
   },
   {
     num: '03',
     label: "PÔLE D'EXPERTISE 03",
-    title: 'Climatisation & Froid Industriel',
+    title: 'Climatisation, Froid & Plomberie',
     paragraph:
-      'Conception, installation et maintenance de systèmes de climatisation centralisée et de froid industriel adaptés aux exigences des environnements tertiaires et industriels. Nous proposons des solutions performantes intégrant la régulation thermique, le contrôle de l\'humidité et la gestion des températures afin de garantir le confort des espaces, la conservation des produits et la continuité de vos processus industriels.',
+      'LUCIOLE ENERGY conçoit, réalise et maintient des installations de climatisation, froid et plomberie adaptées à chaque environnement.',
+    listHeading: 'Nos domaines',
     points: [
-      { label: 'Systèmes HVAC & VRV', mention: 'Tertiaire & industrie' },
-      { label: 'Chambres froides', mention: 'Positives & négatives' },
-      { label: 'Contrôle hygrométrique', mention: 'Process précision' },
+      { label: 'Climatisation tertiaire, domestique et centralisée' },
+      { label: 'Froid industriel et commercial' },
+      { label: 'Groupes froids' },
+      { label: 'Installations sanitaires' },
+      { label: 'Réseaux de plomberie' },
+      { label: 'Assainissement' },
     ],
     image: SERVICES_IMAGES.pole3,
     alt: 'Installation de froid industriel et de climatisation sur un site industriel',
-    legend: 'Génie climatique · Froid de process',
+    legend: '',
     bgLight: false, // Fond blanc
   },
   {
     num: '04',
     label: "PÔLE D'EXPERTISE 04",
-    title: 'Énergie de Secours & Groupes Électrogènes',
+    title: 'Éclairage public',
     paragraph:
-      'Déploiement et installation de solutions d\'alimentation électrique de secours à travers des groupes électrogènes de différentes puissances, adaptés aux exigences de vos infrastructures. Nos équipements garantissent une alimentation fiable et continue, tout en limitant les interruptions et en assurant la disponibilité permanente de vos installations.',
+      "LUCIOLE ENERGY conçoit, installe et maintient des solutions d'éclairage adaptées aux voiries, sites industriels et espaces professionnels.",
+    listHeading: 'Nos domaines',
     points: [
-      { label: 'Dimensionnement & Installation', mention: 'Toutes puissances' },
-      { label: 'Inverseurs de source', mention: 'Commutation auto' },
-      { label: 'Maintenance préventive', mention: 'Contrats 24/7 B2B' },
+      { label: 'Éclairage de voiries, sites industriels' },
+      { label: "Éclairage d'espaces publics et professionnels" },
+      { label: 'Candélabres et luminaires' },
+      { label: 'Éclairage solaire autonome' },
+      { label: 'Installation et maintenance des équipements' },
     ],
-    image: SERVICES_IMAGES.pole4,
-    alt: 'Équipements de secours électrique et groupes électrogènes sur site',
-    legend: 'Continuité critique · Data centers & usines',
+    image: SERVICES_IMAGES.pole5,
+    alt: "Éclairage public solaire le long d'une avenue à Abidjan",
+    legend: '',
     bgLight: true, // Fond #F6F8F7
   },
   {
     num: '05',
     label: "PÔLE D'EXPERTISE 05",
-    title: 'Éclairage Public & Infrastructures',
+    title: 'Énergie renouvelable',
     paragraph:
-      'Conception, installation et déploiement de solutions d\'éclairage performantes et durables pour les espaces publics, les voiries et les sites industriels. Nous intégrons des technologies LED, des systèmes d\'éclairage solaire autonome et des dispositifs intelligents de gestion afin d\'améliorer la visibilité, renforcer la sécurité des infrastructures et optimiser la consommation énergétique.',
+      "LUCIOLE ENERGY développe des solutions énergétiques durables pour réduire les consommations et renforcer l'autonomie de ses clients.",
+    listHeading: 'Nos solutions',
     points: [
-      { label: 'Réseaux d\'éclairage LED', mention: 'Haute efficacité' },
-      { label: 'Infrastructures souterraines', mention: 'Voiries & sites' },
-      { label: 'Éclairage solaire autonome', mention: 'Hybride · Smart sensors' },
+      { label: 'Installations photovoltaïques' },
+      { label: 'Systèmes solaires autonomes' },
+      { label: 'Solutions solaires hybrides' },
+      { label: 'Stockage par batteries' },
+     
+     
     ],
-    image: SERVICES_IMAGES.pole5,
-    alt: 'Éclairage public solaire le long d\'une avenue à Abidjan',
-    legend: 'Éclairage intelligent · Infrastructures',
+    image: SERVICES_IMAGES.pole2,
+    alt: 'Centrale solaire photovoltaïque au coucher du soleil',
+    legend: '',
     bgLight: false, // Fond blanc
     hasCTA: true,
     ctaText: 'DEMANDER UNE ÉTUDE PERSONNALISÉE',
@@ -272,6 +289,17 @@ function ServiceBlock({ service, index, prefersReduced }) {
               {service.paragraph}
             </p>
 
+            {/* Intitulé de liste (Nos domaines / Nos solutions) */}
+            {service.listHeading && (
+              <p
+                className={`text-[0.75rem] font-semibold uppercase tracking-wider text-[var(--vert-principal)] mb-2 ${textFadeClass(
+                  'delay-450'
+                )}`}
+              >
+                {service.listHeading}
+              </p>
+            )}
+
             {/* Points clés séparés par de fins filets gris */}
             <div
               className={`border-y border-gray-200/70 divide-y divide-gray-200/70 mb-6 ${textFadeClass(
@@ -294,7 +322,7 @@ function ServiceBlock({ service, index, prefersReduced }) {
                           className="text-[var(--vert-accent)]"
                         />
                       </div>
-                      <span className="font-heading font-semibold text-[0.8125rem] sm:text-[0.84375rem] text-gray-700 tracking-wide truncate sm:whitespace-normal">
+                      <span className="font-heading font-semibold text-[0.8125rem] sm:text-[0.84375rem] text-gray-700 tracking-wide whitespace-normal">
                         {label}
                       </span>
                     </div>

@@ -6,7 +6,7 @@ export const aboutData = {
   hero: {
     badge: 'Notre identité',
     title: 'L\'excellence de l\'ingénierie ivoirienne',
-    description: 'Le partenaire de confiance des entreprises pour des infrastructures énergétiques fiables, sécurisées et durables en Côte d\'Ivoire.',
+    description: 'Luciole Energy propose des solutions énergétiques durables et fiables aux entreprises et collectivités.',
     image: heroAproposImg,
     imageAlt: 'Équipe d\'ingénieurs Luciole Energy en réunion technique autour de plans',
   },

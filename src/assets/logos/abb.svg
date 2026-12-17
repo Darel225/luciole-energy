@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 48" role="img" aria-label="ABB">
+  <g fill="#FF000F">
+    <!-- A -->
+    <polygon points="18,8 23,8 15,23 9,23"/>
+    <polygon points="25,8 30,8 37,23 31,23"/>
+    <polygon points="8,25 23,25 23,34 15,34 12,40 4,40"/>
+    <polygon points="25,25 38,25 43,40 35,40 32,34 25,34"/>
+    <!-- First B -->
+    <rect x="47" y="8" width="11" height="15"/>
+    <path d="M60,8 h8 c5.5,0 9,3 9,7.5 c0,3.2 -1.8,5.8 -4.8,7.5 H60 Z"/>
+    <rect x="47" y="25" width="11" height="15"/>
+    <path d="M60,25 h13.5 c3.5,1.6 5.5,4.2 5.5,7.8 c0,4.5 -3.8,7.2 -10,7.2 H60 Z"/>
+    <!-- Second B (exact same geometry as First B, shifted +36) -->
+    <rect x="83" y="8" width="11" height="15"/>
+    <path d="M96,8 h8 c5.5,0 9,3 9,7.5 c0,3.2 -1.8,5.8 -4.8,7.5 H96 Z"/>
+    <rect x="83" y="25" width="11" height="15"/>
+    <path d="M96,25 h13.5 c3.5,1.6 5.5,4.2 5.5,7.8 c0,4.5 -3.8,7.2 -10,7.2 H96 Z"/>
+  </g>
+</svg>

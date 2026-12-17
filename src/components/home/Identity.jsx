@@ -6,9 +6,9 @@ import { useReveal } from '../../hooks/useReveal'
 import { useParallax } from '../../hooks/useParallax'
 
 const engagementPoints = [
-  "Présence locale ancrée avec 7 agences déployées en Côte d'Ivoire.",
-  "Maîtrise technique globale des réseaux HT/BT, froid industriel et solaire.",
-  "Exigence de management qualité certifiée ISO 9001:2015.",
+  "Une équipe d'hommes et de femmes qualifiés, opérationnelle 24h/7j.",
+  "Siège social à Abidjan et représentations permanentes à Bouaké, Yamoussoukro, Korhogo, Daloa, Abengourou, Man et San Pedro.",
+  "Certifiés ISO 9001 version 2015.",
 ]
 
 export default function Identity() {
@@ -37,7 +37,7 @@ export default function Identity() {
           <div className="order-1 lg:order-1 flex flex-col justify-center max-w-[600px]">
             {/* 1. Étiquette */}
             <p className="reveal text-[var(--fs-label)] uppercase font-semibold text-[var(--vert-accent)] tracking-[0.22em] mb-3">
-              Notre identité & engagement
+              Qui sommes-nous ?
             </p>
 
             {/* 2. Titre H2 unifié en un seul bloc */}
@@ -45,7 +45,7 @@ export default function Identity() {
               className="reveal stagger-1 font-bold text-[var(--texte-titre)] leading-[1.18] tracking-[-0.015em] max-w-[26ch]"
               style={{ fontSize: 'var(--fs-h2)' }}
             >
-              L'ingénierie ivoirienne au standard international.
+              LUCIOLE ENERGY
             </h2>
 
             {/* 3. Trait d'accent signature (.reveal--line, 700ms) */}
@@ -55,9 +55,12 @@ export default function Identity() {
               aria-hidden="true"
             />
 
-            {/* 4. Paragraphe principal */}
+            {/* 4. Paragraphes principaux */}
+            <p className="reveal stagger-3 text-[var(--fs-body)] leading-[1.7] text-[var(--gris-texte)] max-w-[600px] mb-4">
+              Luciole Energy accompagne les entreprises, industries, chantiers et collectivités dans la mise en place de solutions énergétiques fiables et durables.
+            </p>
             <p className="reveal stagger-3 text-[var(--fs-body)] leading-[1.7] text-[var(--gris-texte)] max-w-[600px] mb-6">
-              Luciole Energy est votre partenaire stratégique pour la conception, la réalisation et la maintenance de vos infrastructures énergétiques. Nous garantissons fiabilité, sécurité et conformité aux normes ISO 9001:2015.
+              De l'installation solaire aux groupes électrogènes, en passant par les onduleurs, transformateurs, cellules HTA et réseaux électriques, nous mettons notre expertise au service de la performance énergétique de nos clients.
             </p>
 
             {/* 5. 3 points d'engagement avec icône Check animée (scale 0.6 -> 1) */}
@@ -77,13 +80,13 @@ export default function Identity() {
               })}
             </ul>
 
-            {/* 6. Bouton contour "Découvrir notre entreprise" */}
+            {/* 6. Bouton contour "Découvrir notre histoire" */}
             <div className="reveal stagger-6 pt-1">
               <Link
                 to="/a-propos"
                 className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-[8px] border border-[var(--vert-principal)] text-[var(--vert-principal)] hover:bg-[var(--vert-principal)] hover:text-white transition-all duration-300 text-[0.875rem] font-semibold shadow-sm hover:shadow hover:-translate-y-[1px]"
               >
-                <span>Découvrir notre entreprise</span>
+                <span>Découvrir notre histoire</span>
                 <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
             </div>
@@ -147,7 +150,7 @@ export default function Identity() {
                   className="text-[0.8125rem] font-semibold leading-tight"
                   style={{ color: '#0E1A14' }}
                 >
-                  Excellence technique & Rigueur locale
+                  Installation sécurisée
                 </span>
               </div>
             </div>

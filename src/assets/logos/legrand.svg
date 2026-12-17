@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 48" role="img" aria-label="Legrand">
+  <g transform="translate(8, 12)">
+    <rect x="0" y="0" width="22" height="22" rx="1.5" fill="#E30613"/>
+    <rect x="5" y="5" width="12" height="12" fill="#FFFFFF"/>
+    <rect x="8.5" y="8.5" width="5" height="5" fill="#E30613"/>
+    <rect x="13" y="0" width="4" height="5" fill="#FFFFFF"/>
+  </g>
+  <text x="38" y="31" fill="#E30613" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="23" letter-spacing="-0.6">legrand</text>
+</svg>

@@ -1,7 +1,7 @@
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useDevisModal } from '../../context/DevisModalContext'
-import { ArrowRight, Clock, CheckCircle2, Award } from 'lucide-react'
+import { ArrowRight, CheckCircle2, Award } from 'lucide-react'
 import ctaDevisImg from '../../assets/images/image-devis.webp'
 import { useReveal } from '../../hooks/useReveal'
 import { useParallax } from '../../hooks/useParallax'
@@ -34,7 +34,7 @@ export default function CtaDevis() {
               
               {/* Étiquette */}
               <p className="reveal text-[var(--fs-label)] uppercase font-semibold text-[var(--vert-accent)] tracking-[0.22em] mb-2">
-                Démarrer un projet
+                Obtenir un devis
               </p>
 
              
@@ -56,10 +56,10 @@ export default function CtaDevis() {
 
               {/* Paragraphe en --fs-body */}
               <p className="reveal stagger-4 text-[var(--fs-body)] leading-[1.7] text-[var(--gris-texte)] mb-6 max-w-[600px]">
-                Un projet industriel ou tertiaire en Côte d'Ivoire ? Nos ingénieurs sont prêts à vous accompagner avec rigueur et haute disponibilité.
+                Demandez votre devis dès maintenant avec Luciole Energy.
               </p>
 
-              {/* Bouton avec impulsion halo unique + Mention Réponse sous 24h ouvrées */}
+              {/* Bouton avec impulsion halo unique */}
               <div className="reveal stagger-5 flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6 mb-6 w-full sm:w-auto">
                 <button
                   type="button"
@@ -69,22 +69,21 @@ export default function CtaDevis() {
                   <span>Demander un devis</span>
                   <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
-
-                <div className="flex items-center gap-2 text-[var(--fs-small)] text-[var(--gris-texte)] font-medium">
-                  <Clock size={16} className="text-[var(--vert-principal)] shrink-0" aria-hidden="true" />
-                  <span>Réponse sous 24h ouvrées</span>
-                </div>
               </div>
 
-              {/* 2 mentions de réassurance sous le bouton */}
-              <div className="reveal stagger-6 grid grid-cols-1 sm:grid-cols-2 gap-3 pt-5 border-t border-[var(--gris-bordure)] w-full">
+              {/* 3 mentions de réassurance sous le bouton */}
+              <div className="reveal stagger-6 grid grid-cols-1 gap-3 pt-5 border-t border-[var(--gris-bordure)] w-full">
                 <div className="flex items-center gap-2.5 text-[var(--fs-small)] text-[var(--texte-titre)] font-medium">
                   <CheckCircle2 size={16} className="text-[var(--vert-principal)] shrink-0" aria-hidden="true" />
-                  <span>Études d'ingénierie</span>
+                  <span>Équipe qualifiée opérationnelle 24h/7j</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-[var(--fs-small)] text-[var(--texte-titre)] font-medium">
                   <CheckCircle2 size={16} className="text-[var(--vert-principal)] shrink-0" aria-hidden="true" />
-                  <span>Normes ISO 9001 & Sécurité</span>
+                  <span>Certifiés ISO 9001 version 2015</span>
+                </div>
+                <div className="flex items-center gap-2.5 text-[var(--fs-small)] text-[var(--texte-titre)] font-medium">
+                  <CheckCircle2 size={16} className="text-[var(--vert-principal)] shrink-0" aria-hidden="true" />
+                  <span>Interventions sur tout le territoire national</span>
                 </div>
               </div>
 

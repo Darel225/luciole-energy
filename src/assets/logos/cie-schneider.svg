@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 52" role="img" aria-label="CIE – Authorized Services Reseller Schneider Electric">
+  <!-- CIE official open-frame C - I - E logo -->
+  <g transform="translate(4, 9)">
+    <!-- Orange C open frame with inner notch -->
+    <path d="M3,2 H38 V11 H15 V23 H38 V32 H3 Z" fill="none" stroke="#F38B00" stroke-width="3.6" stroke-linejoin="miter"/>
+    <polygon points="17,13 36,13 24,23 17,23" fill="#F38B00"/>
+    <!-- Vertical I (orange-to-green accent) -->
+    <rect x="44" y="2" width="8" height="30" fill="none" stroke="#1EA543" stroke-width="3.4"/>
+    <line x1="41" y1="15" x2="50" y2="6" stroke="#F38B00" stroke-width="3.2" stroke-linecap="square"/>
+    <!-- Green E open frame -->
+    <path d="M58,2 H92 V10.5 H70 V13.8 H88 V20.2 H70 V23.5 H92 V32 H58 Z" fill="none" stroke="#1EA543" stroke-width="3.6" stroke-linejoin="miter"/>
+  </g>
+  <!-- Divider -->
+  <line x1="108" y1="8" x2="108" y2="44" stroke="#D1D5DB" stroke-width="1.2"/>
+  <!-- Authorized Services Reseller Schneider Electric badge -->
+  <g transform="translate(118, 3)">
+    <rect x="0" y="0" width="104" height="46" rx="2.5" fill="#FFFFFF" stroke="#009530" stroke-width="1.6"/>
+    <text x="52" y="12" text-anchor="middle" fill="#009530" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="9.5">Authorized</text>
+    <text x="52" y="20.5" text-anchor="middle" fill="#009530" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="7.5">Services Reseller</text>
+    <text x="52" y="27.5" text-anchor="middle" fill="#009530" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="5.8">IT Critical Power &amp; Cooling</text>
+    <rect x="0.8" y="31" width="102.4" height="14.2" rx="1.5" fill="#009530"/>
+    <text x="52" y="40.5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="8.6">Schneider Electric</text>
+  </g>
+</svg>

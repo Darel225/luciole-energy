@@ -103,14 +103,14 @@ export default function Projects() {
         {/* En-tête de section centré (stagger 90ms) */}
         <div ref={headerRef} className="text-center max-w-3xl mx-auto mb-10 flex flex-col items-center">
           <p className="reveal text-[var(--fs-label)] uppercase font-semibold text-[var(--vert-accent)] tracking-[0.22em] mb-3">
-            Portfolio & Expérience terrain
+            Nos réalisations
           </p>
           
           <h2
             className="reveal stagger-1 font-bold text-[var(--texte-titre)] leading-[1.18] tracking-[-0.015em]"
             style={{ fontSize: 'var(--fs-h2)' }}
           >
-            Projets Phares
+            Des solutions concrètes, des résultats visibles.
           </h2>
           
           {/* Trait d'accent signature centré : scaleX depuis le centre (40px x 3px) */}
@@ -121,7 +121,7 @@ export default function Projects() {
           />
 
           <p className="reveal stagger-3 text-[var(--fs-body)] leading-[1.7] text-[var(--gris-texte)] max-w-[600px] mx-auto text-center">
-            Découvrez une sélection de nos interventions majeures dans l'industrie, le tertiaire et les infrastructures stratégiques en Côte d'Ivoire.
+            Chaque projet réalisé par Luciole Energy démontre notre expertise, notre fiabilité et notre engagement pour une énergie durable.
           </p>
         </div>
 
@@ -134,6 +134,17 @@ export default function Projects() {
               index={index}
             />
           ))}
+        </div>
+
+        {/* Bouton de section vers /realisations */}
+        <div className="mt-10 flex justify-center">
+          <Link
+            to="/realisations"
+            className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-[8px] border border-[var(--vert-principal)] text-[var(--vert-principal)] hover:bg-[var(--vert-principal)] hover:text-white transition-all duration-300 text-[0.875rem] font-semibold shadow-sm hover:shadow hover:-translate-y-[1px]"
+          >
+            <span>Explorer nos réalisations</span>
+            <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1" />
+          </Link>
         </div>
 
       </div>

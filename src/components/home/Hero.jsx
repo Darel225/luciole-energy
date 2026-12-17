@@ -116,7 +116,7 @@ export default function Hero() {
           {/* t=250ms : Étiquette / Pastille discrète */}
           <div className="section-badge-dark mb-5 hero-badge-anim">
             <span className="w-2 h-2 rounded-full bg-[var(--vert-accent-light)] animate-pulse" aria-hidden="true" />
-            <span>Ingénierie & Énergies Industrielles</span>
+            <span>VOTRE PARTENAIRE EN ÉNERGIES</span>
           </div>
 
           {/* t=380ms : Titre Principal H1 forcé en blanc + filtre blur(8px) -> 0 + ombre douce */}
@@ -124,7 +124,7 @@ export default function Hero() {
             L'expertise au service<br />
             <span className="sm:whitespace-nowrap">
               de vos{' '}
-              <span className="hero-highlight-word">projets énergétiques</span>.
+              <span className="hero-highlight-word">projets énergétiques</span>
             </span>
           </h1>
 
@@ -133,7 +133,7 @@ export default function Hero() {
             className="hero-p-anim text-[1rem] sm:text-[1.0625rem] leading-[1.65] mb-8 font-normal max-w-[560px]"
             style={{ color: 'rgba(255, 255, 255, 0.88)' }}
           >
-            De l'étude à la réalisation, Luciole Energy accompagne les entreprises et les industries avec des solutions énergétiques fiables, performantes et durables.
+            De l'étude d'exécution à leur réalisation, nous vous accompagnons dans la réussite de vos projets tout en garantissant le respect de vos cahiers des charges.
           </p>
 
           {/* t=800ms & t=900ms : Groupe de deux boutons d'action */}

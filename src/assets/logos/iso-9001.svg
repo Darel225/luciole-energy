@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 48" role="img" aria-label="ISO 9001 version 2015">
+  <rect x="2" y="4" width="138" height="40" rx="6" fill="#0B3B24"/>
+  <circle cx="24" cy="24" r="13" fill="#1F9D5C" fill-opacity="0.2" stroke="#34D399" stroke-width="1.6"/>
+  <path d="M18,24 L22,28 L31,19" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="45" y="22" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="14" letter-spacing="0.5">ISO 9001</text>
+  <text x="45" y="34.5" fill="#34D399" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="9.5" letter-spacing="0.6">VERSION 2015</text>
+</svg>

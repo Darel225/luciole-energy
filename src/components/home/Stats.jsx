@@ -4,18 +4,17 @@ import { useReveal } from '../../hooks/useReveal'
 import { useCountUp } from '../../hooks/useCountUp'
 
 function StatItem({ stat, index, isVisible, isLast }) {
-  const { count, suffixVisible } = useCountUp(stat.numericTarget, {
+  const isNumeric = typeof stat.numericTarget === 'number'
+  const { count, suffixVisible } = useCountUp(isNumeric ? stat.numericTarget : 0, {
     duration: 1400,
     suffix: stat.suffix,
-    isTriggered: isVisible,
+    isTriggered: isVisible && isNumeric,
   })
 
   // Largeurs minimales réservées pour éviter tout saut de mise en page (CLS = 0)
   const minWidthMap = {
-    'stat-1': '2.2ch',
-    'stat-2': '3.2ch',
     'stat-3': '1.3ch',
-    'stat-4': '2.2ch',
+    'stat-4': '1.3ch',
   }
 
   return (
@@ -44,18 +43,26 @@ function StatItem({ stat, index, isVisible, isLast }) {
           fontSize: 'clamp(1.75rem, 2.6vw, 2.25rem)',
         }}
       >
-        <span
-          className="inline-block text-right"
-          style={{ minWidth: minWidthMap[stat.id] || '2ch' }}
-        >
-          {count}
-        </span>
-        <span
-          style={{ color: '#34D399' }}
-          className={`transition-opacity duration-300 ${suffixVisible ? 'opacity-100' : 'opacity-0'}`}
-        >
-          {stat.suffix}
-        </span>
+        {isNumeric ? (
+          <>
+            <span
+              className="inline-block text-center"
+              style={{ minWidth: minWidthMap[stat.id] || '1.3ch' }}
+            >
+              {count}
+            </span>
+            {stat.suffix && (
+              <span
+                style={{ color: '#34D399' }}
+                className={`transition-opacity duration-300 ${suffixVisible ? 'opacity-100' : 'opacity-0'}`}
+              >
+                {stat.suffix}
+              </span>
+            )}
+          </>
+        ) : (
+          <span className="inline-block whitespace-nowrap">{stat.value}</span>
+        )}
       </div>
 
       {/* Libellé de la statistique */}
@@ -101,7 +108,7 @@ export default function Stats() {
               color: 'rgba(255, 255, 255, 0.85)',
             }}
           >
-            Indicateurs d'excellence & disponibilité
+            Luciole Energy en chiffres
           </p>
         </div>
 

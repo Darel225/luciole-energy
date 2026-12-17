@@ -11,7 +11,6 @@ import {
   X,
   Loader2,
   ArrowRight,
-  ShieldCheck,
   ChevronDown,
   Check,
   CheckCircle2,
@@ -240,7 +239,7 @@ export default function DevisRequestModal() {
       setSubmitStatus({
         type: 'error',
         message:
-          'Une erreur inattendue est survenue. Veuillez nous joindre au +225 07 07 23 73 53.',
+          'Une erreur inattendue est survenue. Veuillez nous joindre au +225 07 07 237 353.',
       })
     } finally {
       setIsSubmitting(false)
@@ -283,7 +282,7 @@ export default function DevisRequestModal() {
             Étude Technique & Chiffrage de Projet
           </h2>
           <p className="text-xs sm:text-[0.8125rem] text-[var(--gris-texte)] mt-1 leading-relaxed">
-            Recevez une proposition technique et un chiffrage sur-mesure sous 24 à 48h ouvrées.
+            Recevez une proposition technique et un chiffrage sur-mesure.
           </p>
 
           {/* Bouton Fermer */}
@@ -307,7 +306,7 @@ export default function DevisRequestModal() {
               Demande d'étude transmise
             </h3>
             <p className="text-sm text-[var(--gris-texte)] max-w-md mx-auto mb-8 leading-relaxed">
-              Merci pour votre confiance. Nos ingénieurs d'affaires étudient dès à présent vos spécifications techniques et vous contacteront sous 24 à 48 heures ouvrées.
+              Merci pour votre envoi ! Nous reviendrons vers vous très prochainement.
             </p>
             <button
               type="button"
@@ -433,7 +432,7 @@ export default function DevisRequestModal() {
                       type="tel"
                       id="modal-field-phone"
                       required
-                      placeholder="ex: +225 07 07 23 73 53"
+                      placeholder="ex: +225 07 07 237 353"
                       value={form.phone}
                       onKeyDown={handlePhoneKeyDown}
                       onChange={(e) => {
@@ -645,14 +644,6 @@ export default function DevisRequestModal() {
               )}
 
               {errors.file && <p className="text-[11px] text-red-600">{errors.file}</p>}
-
-              {/* Reassurance confidentialité */}
-              <div className="flex items-center gap-2 pt-1 text-gray-500">
-                <ShieldCheck size={15} className="text-[var(--vert-accent)] shrink-0" />
-                <span className="text-[11px]">
-                  Vos documents restent strictement confidentiels et sont protégés par le secret professionnel.
-                </span>
-              </div>
             </div>
 
             {/* Pied d'action */}

@@ -46,6 +46,10 @@ export default function Navbar() {
         {/* Logo cliquable Luciole Energy avec scale proportionnel */}
         <Link
           to="/"
+          onClick={() => {
+            setIsOpen(false)
+            window.scrollTo({ top: 0, behavior: 'smooth' })
+          }}
           className="flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vert-accent)] rounded"
           aria-label="Retour à l'accueil Luciole Energy"
         >

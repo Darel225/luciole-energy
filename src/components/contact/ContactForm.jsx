@@ -10,7 +10,6 @@ import {
   FileText,
   Loader2,
   ArrowRight,
-  ShieldCheck,
   ChevronDown,
   Check,
   CheckCircle2,
@@ -211,7 +210,7 @@ export default function ContactForm() {
     } catch {
       setSubmitStatus({
         type: 'error',
-        message: 'Une erreur est survenue lors de l’envoi. Veuillez réessayer ou nous contacter au +225 07 07 23 73 53.',
+        message: 'Une erreur est survenue lors de l’envoi. Veuillez réessayer ou nous contacter au +225 07 07 237 353.',
       })
     } finally {
       setIsSubmitting(false)
@@ -253,7 +252,7 @@ export default function ContactForm() {
             Demande d'étude transmise
           </h2>
           <p className="contact-success-p text-sm text-[var(--gris-texte)] max-w-md mx-auto mb-8 leading-relaxed">
-            Merci. Un ingénieur d'affaires Luciole Energy étudiera votre cahier des charges et vous recontactera sous 24 à 48 heures ouvrées.
+            Merci pour votre envoi ! Nous reviendrons vers vous très prochainement.
           </p>
           <button
             type="button"
@@ -415,7 +414,7 @@ export default function ContactForm() {
                       type="tel"
                       id="field-phone"
                       required
-                      placeholder="ex: +225 07 07 23 73 53"
+                      placeholder="ex: +225 07 07 237 353"
                       value={form.phone}
                       onKeyDown={handlePhoneKeyDown}
                       onChange={(e) => {
@@ -659,14 +658,6 @@ export default function ContactForm() {
                   {errors.file}
                 </p>
               )}
-
-              {/* Reassurance confidentialité */}
-              <div className="flex items-center gap-2 pt-1 text-gray-500">
-                <ShieldCheck size={15} className="contact-confidentiality-shield text-[var(--vert-accent)] shrink-0" />
-                <span className="contact-confidentiality-text text-[11px]">
-                  Vos documents restent strictement confidentiels et sont protégés par le secret professionnel.
-                </span>
-              </div>
             </div>
 
             {/* Bouton de soumission */}

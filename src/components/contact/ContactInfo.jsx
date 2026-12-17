@@ -1,9 +1,27 @@
 import { useRef } from 'react'
-import { MapPin, Phone, Mail, Clock } from 'lucide-react'
+import { MapPin, Phone, Mail } from 'lucide-react'
 import { companyContact, contactPageData } from '../../data/contact'
 import { useReveal, useCardReveal } from '../../hooks/useReveal'
 
-function CoordItem({ icon: Icon, delay = 0, title, main, sub, href }) {
+function FacebookIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  )
+}
+
+function LinkedInIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+      <rect width="4" height="12" x="2" y="9" />
+      <circle cx="4" cy="4" r="2" />
+    </svg>
+  )
+}
+
+function CoordItem({ icon: Icon, delay = 0, title, main, sub, href, links }) {
   const itemRef = useRef(null)
   const { isVisible, isDone } = useCardReveal(itemRef, delay)
 
@@ -29,14 +47,26 @@ function CoordItem({ icon: Icon, delay = 0, title, main, sub, href }) {
         >
           {title}
         </span>
-        {href ? (
+        {links ? (
+          <div className="contact-coord-line-2 flex flex-col space-y-1">
+            {links.map((item) => (
+              <a
+                key={item.raw}
+                href={item.href}
+                className="font-semibold text-[var(--texte-titre)] hover:text-[var(--vert-accent)] leading-snug transition-colors duration-250 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vert-accent)] rounded w-fit inline-block"
+                style={{ fontSize: '1rem' }}
+              >
+                {item.display}
+              </a>
+            ))}
+          </div>
+        ) : href ? (
           <a
             href={href}
-            className="contact-coord-line-2 contact-coord-link font-semibold text-[var(--texte-titre)] hover:text-[var(--vert-accent)] leading-snug transition-colors duration-250 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vert-accent)] rounded w-fit relative inline-block"
+            className="contact-coord-line-2 contact-coord-link font-semibold text-[var(--texte-titre)] hover:text-[var(--vert-accent)] leading-snug transition-colors duration-250 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vert-accent)] rounded w-fit inline-block"
             style={{ fontSize: '1rem' }}
           >
-            <span>{main}</span>
-            <span className="contact-coord-underline" aria-hidden="true" />
+            {main}
           </a>
         ) : (
           <span
@@ -46,12 +76,14 @@ function CoordItem({ icon: Icon, delay = 0, title, main, sub, href }) {
             {main}
           </span>
         )}
-        <span
-          className="contact-coord-line-3 text-[var(--gris-texte)] leading-tight mt-0.5"
-          style={{ fontSize: 'var(--fs-small)' }}
-        >
-          {sub}
-        </span>
+        {sub && (
+          <span
+            className="contact-coord-line-3 text-[var(--gris-texte)] leading-tight mt-0.5"
+            style={{ fontSize: 'var(--fs-small)' }}
+          >
+            {sub}
+          </span>
+        )}
       </div>
     </div>
   )
@@ -59,7 +91,7 @@ function CoordItem({ icon: Icon, delay = 0, title, main, sub, href }) {
 
 export default function ContactInfo() {
   const { info } = contactPageData
-  const { phone, email, address, hours, emergency } = companyContact
+  const { phones, email, address, socials, emergency } = companyContact
 
   const headerRef = useRef(null)
   const isHeaderVisible = useReveal(headerRef, { threshold: 0.15 })
@@ -141,22 +173,19 @@ export default function ContactInfo() {
         <CoordItem
           icon={Phone}
           delay={140}
-          title="Ligne directe & bureau d'études"
-          main={phone.display}
-          sub={phone.label}
-          href={phone.href}
+          title="Téléphones"
+          links={phones}
         />
         <CoordItem
           icon={Mail}
           delay={280}
           title="Courriel officiel"
           main={email.display}
-          sub={email.label}
           href={email.href}
         />
       </address>
 
-      {/* 6 & 7. Séparateur et Horaires */}
+      {/* 6 & 7. Séparateur et Réseaux sociaux */}
       <div ref={footerRef}>
         {/* 6. Séparateur fin 1px */}
         <div
@@ -166,20 +195,36 @@ export default function ContactInfo() {
           aria-hidden="true"
         />
 
-        {/* 7. Ligne d'horaires */}
+        {/* 7. Réseaux sociaux */}
         <div
           className={`contact-hours ${
             isFooterVisible ? 'is-visible' : ''
-          } flex items-center gap-2.5 text-[var(--gris-texte)] mb-5`}
+          } flex flex-wrap items-center gap-3 mb-5`}
         >
-          <Clock size={16} style={{ color: 'var(--vert-accent)' }} className="shrink-0" aria-hidden="true" />
-          <span style={{ fontSize: 'var(--fs-small)' }}>{hours.label} : </span>
           <span
-            className="font-semibold text-[var(--texte-titre)]"
-            style={{ fontSize: 'var(--fs-small)' }}
+            className="uppercase tracking-wider text-[var(--gris-texte)] font-semibold"
+            style={{ fontSize: 'var(--fs-micro)' }}
           >
-            {hours.schedule}
+            Suivez-nous :
           </span>
+          <div className="flex items-center gap-2.5">
+            {socials.map((social) => (
+              <a
+                key={social.id}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={social.name}
+                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[8px] border border-[var(--gris-bordure)] bg-white text-[var(--texte-titre)] hover:border-[var(--vert-accent)] hover:text-[var(--vert-principal)] transition-colors duration-250 font-semibold"
+                style={{ fontSize: 'var(--fs-small)' }}
+              >
+                <span style={{ color: 'var(--vert-accent)' }}>
+                  {social.id === 'facebook' ? <FacebookIcon /> : <LinkedInIcon />}
+                </span>
+                <span>{social.name}</span>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
 
